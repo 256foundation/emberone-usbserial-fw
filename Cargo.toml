@@ -2,7 +2,7 @@
 name = "firmware"
 version = "0.0.1"
 edition = "2021"
-license = "MIT"
+license = "GPL-3.0-only"
 
 [dependencies]
 const-murmur3 = "0.2.1"
